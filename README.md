@@ -11,7 +11,7 @@ I aim to break into the cybersecurity field through roles such as SOC Analyst, C
 
 | Skill | Project | Status |
 |-------|---------|--------|
-| Incident Response Planning and Execution | [IR Report](https://github.com/SNTBAMI/IR-Report) | Published |
+| Incident Response Planning and Execution | [IR Report](https://github.com/SNTBAMI/IR-Report) | In progress |
 | Cloud IAM Configuration and Auditing | IAM + Logging Project | In progress |
 | SIEM Implementation and Log Analysis | Splunk Labs / Log Correlation Exercises | In progress |
 | Network Traffic Monitoring and Attack Detection | Packet Tracer Labs | In progress |
@@ -27,7 +27,7 @@ I aim to break into the cybersecurity field through roles such as SOC Analyst, C
 <img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
 
 ## Projects
-- [IR Report](https://github.com/SNTBAMI/IR-Report)
+- [IR Report](https://github.com/SNTBAMI/IR-Report) (in progress)
 - Detection Lab (in progress)
 - IAM + Logging (in progress)
 - Packet Tracer Labs (in progress)
